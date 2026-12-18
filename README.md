@@ -1,3 +1,5 @@
+> **Superseded:** This repository has been succeeded by [PhotoScout](https://github.com/24th-Frame-Media/photoscout). Active development, issues, and updates now live there, and this repo is kept for archival reference only.
+> 
 # Location Scout
 
 A self-hosted map of photography spots and when the light works at them.
